@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LiveType Speed Tester</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">
+                <span class="icon">⌨️</span>
+                LiveType Speed Tester
+            </h1>
+            <p class="subtitle">Professional real-time typing speed measurement</p>
+        </header>
+
+        <main class="main-content">
+            <div class="quick-actions">
+                <button id="startTestBtn" class="btn btn-primary" aria-label="Start monitoring typing speed">
+                    <span class="btn-icon">▶️</span>
+                    Start Monitoring
+                </button>
+                
+                <div class="shortcut-hint">
+                    <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>
+                </div>
+            </div>
+
+            <div class="stats-preview">
+                <div class="stat-item">
+                    <span class="stat-label">Last WPM</span>
+                    <span class="stat-value" id="lastWpm">--</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Best WPM</span>
+                    <span class="stat-value" id="bestWpm">--</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Tests</span>
+                    <span class="stat-value" id="totalTests">0</span>
+                </div>
+            </div>
+
+            <div class="features-list">
+                <div class="feature">
+                    <span class="feature-icon">⚡</span>
+                    <span class="feature-text">Real-time metrics</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">🎯</span>
+                    <span class="feature-text">Professional accuracy</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">🔒</span>
+                    <span class="feature-text">Privacy-focused</span>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <button id="optionsBtn" class="btn btn-secondary" aria-label="Open options">
+                ⚙️ Options
+            </button>
+            <button id="aboutBtn" class="btn btn-secondary" aria-label="About extension">
+                ℹ️ About
+            </button>
+        </footer>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
